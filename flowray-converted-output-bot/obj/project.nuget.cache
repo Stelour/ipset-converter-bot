@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "BlDhFJQom7o=",
+  "success": true,
+  "projectFilePath": "/home/stlr/RiderProjects/flowray-converted-output-bot/flowray-converted-output-bot/flowray-converted-output-bot.csproj",
+  "expectedPackageFiles": [
+    "/home/stlr/.nuget/packages/dotnetenv/3.2.0/dotnetenv.3.2.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.extensions.configuration/1.1.2/microsoft.extensions.configuration.1.1.2.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.extensions.configuration.abstractions/1.1.2/microsoft.extensions.configuration.abstractions.1.1.2.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.extensions.options/8.0.0/microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.netcore.platforms/1.1.0/microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/netstandard.library/1.6.1/netstandard.library.1.6.1.nupkg.sha512",
+    "/home/stlr/.nuget/packages/superpower/3.0.0/superpower.3.0.0.nupkg.sha512",
+    "/home/stlr/.nuget/packages/telegram.bot/22.10.4/telegram.bot.22.10.4.nupkg.sha512",
+    "/home/stlr/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
